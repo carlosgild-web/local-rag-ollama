@@ -212,7 +212,10 @@ Portfolio project #1 of the Hilda & Luna series, AI tools for a fictional bead-m
 3. [hl-create-design](https://github.com/carlosgild-web/hl-create-design): KiCad projects with the company title block; the AI guides, the code decides
 4. [hl-bead-studio](https://github.com/carlosgild-web/hl-bead-studio): glass beads and charms from a sentence to CAD, drawing and render
 
-Also: [windows-system-monitor](https://github.com/carlosgild-web/windows-system-monitor), config-driven monitoring and auto-remediation for Windows.
+Also:
+
+- [windows-system-monitor](https://github.com/carlosgild-web/windows-system-monitor): config-driven monitoring and auto-remediation for Windows
+- [pcb-datasheet-carryover](https://github.com/carlosgild-web/pcb-datasheet-carryover): PCB data sheets carried into a new Excel template version by field meaning (PowerShell + WPF)
 
 Hilda & Luna Beadworks, its people and its documents are fictional; the website's photos were made with Google Gemini ([details](docs/site-images.md)). Roadmap: [PLAN.md](PLAN.md) · changes: [CHANGELOG.md](CHANGELOG.md).
 

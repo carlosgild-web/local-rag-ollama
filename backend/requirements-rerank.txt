@@ -2,5 +2,5 @@
 # ChromaDB already pulls these in; listed so the reranker doesn't rely on it.
 # The model itself: python -m app.cli reranker-download (into DATA_DIR/hf).
 onnxruntime>=1.32.0
-tokenizers>=0.23.3
+tokenizers>=1.0.0
 numpy>=2.4.6
